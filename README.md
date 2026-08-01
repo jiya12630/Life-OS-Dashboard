@@ -34,3 +34,6 @@ streamlit run app.py
 ## Author
 
 Jiya
+
+
+https://life-os-dashboard.streamlit.app/?date=2026-07-01&time=395&score=69
